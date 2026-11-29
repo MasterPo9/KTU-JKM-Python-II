@@ -1,0 +1,3 @@
+Lukas;70
+Ona;85
+Jonas;60
